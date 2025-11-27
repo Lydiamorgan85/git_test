@@ -1,2 +1,1 @@
-# git_test
-"Hello odin!"
+# My first commit
